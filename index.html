@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <base href="/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Art</title>
+  <link rel="stylesheet" href="art_style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">Art</div>
+    <nav class="modes" id="modes">
+      <button class="mode active" data-mode="artist">Художник</button>
+      <button class="mode" data-mode="transfer">Перенесення стилю</button>
+    </nav>
+    <nav class="tabs" id="modelTabs">
+      <button class="tab active" data-model="top10">Top 10</button>
+      <button class="tab" data-model="top25">Top 25</button>
+      <button class="tab" data-model="all">All</button>
+      <button class="tab" data-model="ukr">Укр</button>
+    </nav>
+    <a class="back-link" id="backLink" href="/" style="display:none;">← На головну</a>
+  </header>
+
+  <main id="mainView">
+    <h1 id="pageTitle">Ідентифікувати картину за художником та стилем</h1>
+
+    <section class="upload-zone" id="uploadZone">
+      <input type="file" id="fileInput" accept="image/*" hidden />
+      <div class="drop-area" id="dropArea">
+        <p>Завантажити зображення</p>
+        <p class="small">JPG, PNG, WEBP</p>
+      </div>
+      <div class="preview-area" id="previewArea" style="display:none;">
+        <img id="previewImg" src="" alt="Preview" />
+        <button class="clear-btn" id="clearBtn">✕</button>
+      </div>
+    </section>
+
+     <div class="transfer-options" id="transferOptions" style="display:none;">
+      <label class="field">
+        <span>Художник</span>
+        <select id="artistSelect"></select>
+      </label>
+    </div>
+
+    <div class="action-row">
+      <button class="predict-btn" id="predictBtn" disabled>
+        <span class="btn-text">Визначити художника і стиль</span>
+        <span id="btnSpinner" style="display:none;"></span>
+      </button>
+      <div class="model-badge" id="modelBadge">Модель: <strong>top10</strong></div>
+    </div>
+
+    <section class="results" id="results" style="display:none;">
+      <p class="result-main">Результат: <strong id="topArtist"></strong></p>
+      <p class="result-main" id="styleRow" style="display:none;">Стиль: <strong id="topStyle"></strong></p>
+      <button class="toggle-btn" id="toggleBtn">▼ Детальні результати</button>
+      <div class="result-details" id="resultDetails" style="display:none;">
+        <p class="small">Художники</p>
+        <div class="result-grid" id="resultGrid"></div>
+        <p class="small" id="styleHeading" style="margin-top:12px;">Стилі</p>
+        <div class="result-grid" id="styleGrid"></div>
+      </div>
+    </section>
+
+    <section class="transfer-result" id="transferResult" style="display:none;">
+      <p class="result-main">У стилі: <strong id="transferArtist"></strong></p>
+      <div class="compare">
+        <figure>
+          <img id="afterImg" alt="Результат" />
+        </figure>
+      </div>
+      <a class="download-link" id="downloadLink" download>Завантажити результат</a>
+    </section>
+
+    <section class="error-box" id="errorBox" style="display:none;">
+      <p id="errorMsg"></p>
+    </section>
+  </main>
+
+  <main id="settingsView" style="display:none;">
+    <h1>Налаштування</h1>
+
+    <section class="settings-group">
+      <h2>Перенесення стилю</h2>
+      <label class="check">
+        <input type="checkbox" id="hints" />
+        <span>Підказки про манеру художника</span>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="randomSeed" />
+        <span>Випадковий seed</span>
+      </label>
+    </section>
+
+    <section class="settings-group">
+      <h2>Визначення художника та стилю</h2>
+      <label class="check">
+        <input type="checkbox" id="top10" />
+        <span>Показувати вкладку Top 10</span>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="top25" />
+        <span>Показувати вкладку Top 25</span>
+      </label>
+      <p class="small">Вкладки All та Укр показуються завжди.</p>
+    </section>
+
+    <p class="saved-note" id="savedNote">Збережено</p>
+  </main>
+
+  <script src="art.js"></script>
+</body>
+</html>
