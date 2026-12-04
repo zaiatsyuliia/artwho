@@ -1,0 +1,216 @@
+{
+  "top10": [
+    {
+      "slug": "pablo-picasso",
+      "index": 15,
+      "source": "kaggle",
+      "final_count": 439
+    },
+    {
+      "slug": "leonardo-da-vinci",
+      "index": 24,
+      "source": "wikiart",
+      "final_count": 164
+    },
+    {
+      "slug": "paul-cezanne",
+      "index": 16,
+      "source": "kaggle",
+      "final_count": 47
+    },
+    {
+      "slug": "claude-monet",
+      "index": 4,
+      "source": "kaggle",
+      "final_count": 73
+    },
+    {
+      "slug": "albrecht-durer",
+      "index": 25,
+      "source": "kaggle",
+      "final_count": 328
+    },
+    {
+      "slug": "vincent-van-gogh",
+      "index": 22,
+      "source": "kaggle",
+      "final_count": 877
+    },
+    {
+      "slug": "edouard-manet",
+      "index": 79,
+      "source": "wikiart",
+      "final_count": 210
+    },
+    {
+      "slug": "henri-matisse",
+      "index": 37,
+      "source": "wikiart",
+      "final_count": 415
+    },
+    {
+      "slug": "paul-gauguin",
+      "index": 30,
+      "source": "wikiart",
+      "final_count": 359
+    },
+    {
+      "slug": "edvard-munch",
+      "index": 36,
+      "source": "wikiart",
+      "final_count": 150
+    }
+  ],
+  "top25": [
+    {
+      "slug": "pablo-picasso",
+      "index": 15,
+      "source": "kaggle",
+      "final_count": 439
+    },
+    {
+      "slug": "leonardo-da-vinci",
+      "index": 24,
+      "source": "wikiart",
+      "final_count": 164
+    },
+    {
+      "slug": "paul-cezanne",
+      "index": 16,
+      "source": "kaggle",
+      "final_count": 47
+    },
+    {
+      "slug": "claude-monet",
+      "index": 4,
+      "source": "kaggle",
+      "final_count": 73
+    },
+    {
+      "slug": "albrecht-durer",
+      "index": 25,
+      "source": "kaggle",
+      "final_count": 328
+    },
+    {
+      "slug": "vincent-van-gogh",
+      "index": 22,
+      "source": "kaggle",
+      "final_count": 877
+    },
+    {
+      "slug": "edouard-manet",
+      "index": 79,
+      "source": "wikiart",
+      "final_count": 210
+    },
+    {
+      "slug": "henri-matisse",
+      "index": 37,
+      "source": "wikiart",
+      "final_count": 415
+    },
+    {
+      "slug": "paul-gauguin",
+      "index": 30,
+      "source": "wikiart",
+      "final_count": 359
+    },
+    {
+      "slug": "edvard-munch",
+      "index": 36,
+      "source": "wikiart",
+      "final_count": 150
+    },
+    {
+      "slug": "andy-warhol",
+      "index": 52,
+      "source": "kaggle",
+      "final_count": 181
+    },
+    {
+      "slug": "gustave-courbet",
+      "index": 107,
+      "source": "wikiart",
+      "final_count": 217
+    },
+    {
+      "slug": "gustav-klimt",
+      "index": 64,
+      "source": "kaggle",
+      "final_count": 117
+    },
+    {
+      "slug": "eugene-delacroix",
+      "index": 127,
+      "source": "wikiart",
+      "final_count": 75
+    },
+    {
+      "slug": "hans-holbein-the-younger",
+      "index": 117,
+      "source": "wikiart",
+      "final_count": 121
+    },
+    {
+      "slug": "edgar-degas",
+      "index": 5,
+      "source": "wikiart",
+      "final_count": 611
+    },
+    {
+      "slug": "fra-angelico",
+      "index": 38,
+      "source": "wikiart",
+      "final_count": 167
+    },
+    {
+      "slug": "georges-seurat",
+      "index": 47,
+      "source": "wikiart",
+      "final_count": 162
+    },
+    {
+      "slug": "salvador-dali",
+      "index": 21,
+      "source": "wikiart",
+      "final_count": 479
+    },
+    {
+      "slug": "tintoretto",
+      "index": 67,
+      "source": "wikiart",
+      "final_count": 187
+    },
+    {
+      "slug": "hieronymus-bosch",
+      "index": 23,
+      "source": "wikiart",
+      "final_count": 182
+    },
+    {
+      "slug": "georges-braque",
+      "index": 91,
+      "source": "wikiart",
+      "final_count": 208
+    },
+    {
+      "slug": "amedeo-modigliani",
+      "index": 104,
+      "source": "wikiart",
+      "final_count": 344
+    },
+    {
+      "slug": "pierre-auguste-renoir",
+      "index": 17,
+      "source": "kaggle",
+      "final_count": 336
+    },
+    {
+      "slug": "egon-schiele",
+      "index": 32,
+      "source": "wikiart",
+      "final_count": 226
+    }
+  ]
+}

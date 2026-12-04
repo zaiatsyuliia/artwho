@@ -1,0 +1,660 @@
+{
+  "artists": [
+    {
+      "slug": "camille-pissarro",
+      "index": 2,
+      "source": "kaggle",
+      "final_count": 91
+    },
+    {
+      "slug": "childe-hassam",
+      "index": 3,
+      "source": "wikiart",
+      "final_count": 550
+    },
+    {
+      "slug": "claude-monet",
+      "index": 4,
+      "source": "kaggle",
+      "final_count": 73
+    },
+    {
+      "slug": "edgar-degas",
+      "index": 5,
+      "source": "wikiart",
+      "final_count": 611
+    },
+    {
+      "slug": "eugene-boudin",
+      "index": 6,
+      "source": "wikiart",
+      "final_count": 555
+    },
+    {
+      "slug": "gustave-dore",
+      "index": 7,
+      "source": "wikiart",
+      "final_count": 753
+    },
+    {
+      "slug": "john-singer-sargent",
+      "index": 11,
+      "source": "wikiart",
+      "final_count": 784
+    },
+    {
+      "slug": "pablo-picasso",
+      "index": 15,
+      "source": "kaggle",
+      "final_count": 439
+    },
+    {
+      "slug": "paul-cezanne",
+      "index": 16,
+      "source": "kaggle",
+      "final_count": 47
+    },
+    {
+      "slug": "pierre-auguste-renoir",
+      "index": 17,
+      "source": "kaggle",
+      "final_count": 336
+    },
+    {
+      "slug": "raphael-kirchner",
+      "index": 19,
+      "source": "wikiart",
+      "final_count": 516
+    },
+    {
+      "slug": "rembrandt",
+      "index": 20,
+      "source": "kaggle",
+      "final_count": 262
+    },
+    {
+      "slug": "salvador-dali",
+      "index": 21,
+      "source": "wikiart",
+      "final_count": 479
+    },
+    {
+      "slug": "vincent-van-gogh",
+      "index": 22,
+      "source": "kaggle",
+      "final_count": 877
+    },
+    {
+      "slug": "hieronymus-bosch",
+      "index": 23,
+      "source": "wikiart",
+      "final_count": 182
+    },
+    {
+      "slug": "leonardo-da-vinci",
+      "index": 24,
+      "source": "wikiart",
+      "final_count": 164
+    },
+    {
+      "slug": "albrecht-durer",
+      "index": 25,
+      "source": "kaggle",
+      "final_count": 328
+    },
+    {
+      "slug": "edouard-cortes",
+      "index": 26,
+      "source": "wikiart",
+      "final_count": 214
+    },
+    {
+      "slug": "sam-francis",
+      "index": 27,
+      "source": "wikiart",
+      "final_count": 317
+    },
+    {
+      "slug": "juan-gris",
+      "index": 28,
+      "source": "wikiart",
+      "final_count": 196
+    },
+    {
+      "slug": "lucas-cranach-the-elder",
+      "index": 29,
+      "source": "wikiart",
+      "final_count": 179
+    },
+    {
+      "slug": "paul-gauguin",
+      "index": 30,
+      "source": "wikiart",
+      "final_count": 359
+    },
+    {
+      "slug": "egon-schiele",
+      "index": 32,
+      "source": "wikiart",
+      "final_count": 226
+    },
+    {
+      "slug": "thomas-eakins",
+      "index": 33,
+      "source": "wikiart",
+      "final_count": 240
+    },
+    {
+      "slug": "gustave-moreau",
+      "index": 34,
+      "source": "wikiart",
+      "final_count": 83
+    },
+    {
+      "slug": "francisco-goya",
+      "index": 35,
+      "source": "kaggle",
+      "final_count": 291
+    },
+    {
+      "slug": "edvard-munch",
+      "index": 36,
+      "source": "wikiart",
+      "final_count": 150
+    },
+    {
+      "slug": "henri-matisse",
+      "index": 37,
+      "source": "wikiart",
+      "final_count": 415
+    },
+    {
+      "slug": "fra-angelico",
+      "index": 38,
+      "source": "wikiart",
+      "final_count": 167
+    },
+    {
+      "slug": "maxime-maufra",
+      "index": 39,
+      "source": "wikiart",
+      "final_count": 119
+    },
+    {
+      "slug": "jan-matejko",
+      "index": 40,
+      "source": "wikiart",
+      "final_count": 167
+    },
+    {
+      "slug": "alfred-sisley",
+      "index": 42,
+      "source": "wikiart",
+      "final_count": 464
+    },
+    {
+      "slug": "mary-cassatt",
+      "index": 43,
+      "source": "wikiart",
+      "final_count": 293
+    },
+    {
+      "slug": "gustave-loiseau",
+      "index": 44,
+      "source": "wikiart",
+      "final_count": 256
+    },
+    {
+      "slug": "fernando-botero",
+      "index": 45,
+      "source": "wikiart",
+      "final_count": 151
+    },
+    {
+      "slug": "georges-seurat",
+      "index": 47,
+      "source": "wikiart",
+      "final_count": 162
+    },
+    {
+      "slug": "joaquã­n-sorolla",
+      "index": 49,
+      "source": "wikiart",
+      "final_count": 335
+    },
+    {
+      "slug": "jacek-malczewski",
+      "index": 50,
+      "source": "wikiart",
+      "final_count": 91
+    },
+    {
+      "slug": "berthe-morisot",
+      "index": 51,
+      "source": "wikiart",
+      "final_count": 225
+    },
+    {
+      "slug": "andy-warhol",
+      "index": 52,
+      "source": "kaggle",
+      "final_count": 181
+    },
+    {
+      "slug": "james-tissot",
+      "index": 55,
+      "source": "wikiart",
+      "final_count": 341
+    },
+    {
+      "slug": "pietro-perugino",
+      "index": 58,
+      "source": "wikiart",
+      "final_count": 173
+    },
+    {
+      "slug": "pierre-bonnard",
+      "index": 59,
+      "source": "wikiart",
+      "final_count": 142
+    },
+    {
+      "slug": "ferdinand-hodler",
+      "index": 60,
+      "source": "wikiart",
+      "final_count": 204
+    },
+    {
+      "slug": "bartolome-esteban-murillo",
+      "index": 61,
+      "source": "wikiart",
+      "final_count": 171
+    },
+    {
+      "slug": "giovanni-boldini",
+      "index": 62,
+      "source": "wikiart",
+      "final_count": 225
+    },
+    {
+      "slug": "henri-martin",
+      "index": 63,
+      "source": "wikiart",
+      "final_count": 140
+    },
+    {
+      "slug": "gustav-klimt",
+      "index": 64,
+      "source": "kaggle",
+      "final_count": 117
+    },
+    {
+      "slug": "odilon-redon",
+      "index": 66,
+      "source": "wikiart",
+      "final_count": 164
+    },
+    {
+      "slug": "tintoretto",
+      "index": 67,
+      "source": "wikiart",
+      "final_count": 187
+    },
+    {
+      "slug": "gene-davis",
+      "index": 68,
+      "source": "wikiart",
+      "final_count": 155
+    },
+    {
+      "slug": "raphael",
+      "index": 69,
+      "source": "wikiart",
+      "final_count": 143
+    },
+    {
+      "slug": "john-henry-twachtman",
+      "index": 70,
+      "source": "wikiart",
+      "final_count": 214
+    },
+    {
+      "slug": "henri-de-toulouse-lautrec",
+      "index": 71,
+      "source": "wikiart",
+      "final_count": 324
+    },
+    {
+      "slug": "antoine-blanchard",
+      "index": 72,
+      "source": "wikiart",
+      "final_count": 170
+    },
+    {
+      "slug": "camille-corot",
+      "index": 74,
+      "source": "wikiart",
+      "final_count": 456
+    },
+    {
+      "slug": "titian",
+      "index": 77,
+      "source": "kaggle",
+      "final_count": 255
+    },
+    {
+      "slug": "maurice-prendergast",
+      "index": 78,
+      "source": "wikiart",
+      "final_count": 362
+    },
+    {
+      "slug": "edouard-manet",
+      "index": 79,
+      "source": "wikiart",
+      "final_count": 210
+    },
+    {
+      "slug": "peter-paul-rubens",
+      "index": 80,
+      "source": "wikiart",
+      "final_count": 259
+    },
+    {
+      "slug": "aubrey-beardsley",
+      "index": 81,
+      "source": "wikiart",
+      "final_count": 161
+    },
+    {
+      "slug": "paolo-veronese",
+      "index": 82,
+      "source": "wikiart",
+      "final_count": 130
+    },
+    {
+      "slug": "joshua-reynolds",
+      "index": 83,
+      "source": "wikiart",
+      "final_count": 200
+    },
+    {
+      "slug": "gustave-caillebotte",
+      "index": 85,
+      "source": "wikiart",
+      "final_count": 182
+    },
+    {
+      "slug": "lucian-freud",
+      "index": 86,
+      "source": "wikiart",
+      "final_count": 234
+    },
+    {
+      "slug": "michelangelo",
+      "index": 87,
+      "source": "wikiart",
+      "final_count": 129
+    },
+    {
+      "slug": "dante-gabriel-rossetti",
+      "index": 88,
+      "source": "wikiart",
+      "final_count": 139
+    },
+    {
+      "slug": "felix-vallotton",
+      "index": 89,
+      "source": "wikiart",
+      "final_count": 169
+    },
+    {
+      "slug": "georges-braque",
+      "index": 91,
+      "source": "wikiart",
+      "final_count": 208
+    },
+    {
+      "slug": "fernand-leger",
+      "index": 93,
+      "source": "wikiart",
+      "final_count": 223
+    },
+    {
+      "slug": "katsushika-hokusai",
+      "index": 95,
+      "source": "wikiart",
+      "final_count": 171
+    },
+    {
+      "slug": "sir-lawrence-alma-tadema",
+      "index": 96,
+      "source": "wikiart",
+      "final_count": 166
+    },
+    {
+      "slug": "ernst-ludwig-kirchner",
+      "index": 98,
+      "source": "wikiart",
+      "final_count": 340
+    },
+    {
+      "slug": "william-merritt-chase",
+      "index": 101,
+      "source": "wikiart",
+      "final_count": 354
+    },
+    {
+      "slug": "hans-memling",
+      "index": 103,
+      "source": "wikiart",
+      "final_count": 151
+    },
+    {
+      "slug": "amedeo-modigliani",
+      "index": 104,
+      "source": "wikiart",
+      "final_count": 344
+    },
+    {
+      "slug": "utagawa-kuniyoshi",
+      "index": 106,
+      "source": "wikiart",
+      "final_count": 199
+    },
+    {
+      "slug": "gustave-courbet",
+      "index": 107,
+      "source": "wikiart",
+      "final_count": 217
+    },
+    {
+      "slug": "william-turner",
+      "index": 108,
+      "source": "wikiart",
+      "final_count": 141
+    },
+    {
+      "slug": "theo-van-rysselberghe",
+      "index": 109,
+      "source": "wikiart",
+      "final_count": 169
+    },
+    {
+      "slug": "joseph-wright",
+      "index": 110,
+      "source": "wikiart",
+      "final_count": 135
+    },
+    {
+      "slug": "edward-burne-jones",
+      "index": 111,
+      "source": "wikiart",
+      "final_count": 84
+    },
+    {
+      "slug": "koloman-moser",
+      "index": 112,
+      "source": "wikiart",
+      "final_count": 85
+    },
+    {
+      "slug": "anthony-van-dyck",
+      "index": 114,
+      "source": "wikiart",
+      "final_count": 163
+    },
+    {
+      "slug": "raoul-dufy",
+      "index": 115,
+      "source": "wikiart",
+      "final_count": 133
+    },
+    {
+      "slug": "frans-hals",
+      "index": 116,
+      "source": "wikiart",
+      "final_count": 176
+    },
+    {
+      "slug": "hans-holbein-the-younger",
+      "index": 117,
+      "source": "wikiart",
+      "final_count": 121
+    },
+    {
+      "slug": "henri-fantin-latour",
+      "index": 119,
+      "source": "wikiart",
+      "final_count": 105
+    },
+    {
+      "slug": "m.c.-escher",
+      "index": 120,
+      "source": "wikiart",
+      "final_count": 126
+    },
+    {
+      "slug": "el-greco",
+      "index": 121,
+      "source": "wikiart",
+      "final_count": 159
+    },
+    {
+      "slug": "james-mcneill-whistler",
+      "index": 123,
+      "source": "wikiart",
+      "final_count": 134
+    },
+    {
+      "slug": "jacob-jordaens",
+      "index": 125,
+      "source": "wikiart",
+      "final_count": 94
+    },
+    {
+      "slug": "thomas-gainsborough",
+      "index": 126,
+      "source": "wikiart",
+      "final_count": 164
+    },
+    {
+      "slug": "eugene-delacroix",
+      "index": 127,
+      "source": "wikiart",
+      "final_count": 75
+    },
+    {
+      "slug": "canaletto",
+      "index": 128,
+      "source": "wikiart",
+      "final_count": 42
+    },
+    {
+      "slug": "rene-magritte",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 194
+    },
+    {
+      "slug": "paul-klee",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 188
+    },
+    {
+      "slug": "sandro-botticelli",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 164
+    },
+    {
+      "slug": "pieter-bruegel",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 134
+    },
+    {
+      "slug": "diego-velazquez",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 128
+    },
+    {
+      "slug": "frida-kahlo",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 120
+    },
+    {
+      "slug": "giotto-di-bondone",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 119
+    },
+    {
+      "slug": "joan-miro",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 102
+    },
+    {
+      "slug": "piet-mondrian",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 84
+    },
+    {
+      "slug": "jan-van-eyck",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 81
+    },
+    {
+      "slug": "diego-rivera",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 70
+    },
+    {
+      "slug": "henri-rousseau",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 70
+    },
+    {
+      "slug": "caravaggio",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 55
+    },
+    {
+      "slug": "jackson-pollock",
+      "index": -1,
+      "source": "kaggle",
+      "final_count": 24
+    }
+  ],
+  "kaggle_cache_dir": "D:\\wikiart\\kaggle_cache",
+  "wikiart_dir": "D:\\wikiart\\dataset"
+}

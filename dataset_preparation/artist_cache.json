@@ -1,0 +1,647 @@
+{
+  "Unknown Artist": {
+    "name": "Unknown artist",
+    "excluded": false,
+    "status": "unknown"
+  },
+  "boris-kustodiev": {
+    "name": "Boris Kustodiev",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "camille-pissarro": {
+    "name": "Camille Pissarro",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "childe-hassam": {
+    "name": "Childe Hassam",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "claude-monet": {
+    "name": "Claude Monet",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "edgar-degas": {
+    "name": "Edgar Degas",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "eugene-boudin": {
+    "name": "Eugene Boudin",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "gustave-dore": {
+    "name": "Gustave Dore",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "ilya-repin": {
+    "name": "Ilya Repin",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "ivan-aivazovsky": {
+    "name": "Ivan Aivazovsky",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "ivan-shishkin": {
+    "name": "Ivan Shishkin",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "john-singer-sargent": {
+    "name": "John Singer Sargent",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "marc-chagall": {
+    "name": "Marc Chagall",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "martiros-saryan": {
+    "name": "Martiros Saryan",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "nicholas-roerich": {
+    "name": "Nicholas Roerich",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "pablo-picasso": {
+    "name": "Pablo Picasso",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "paul-cezanne": {
+    "name": "Paul Cezanne",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "pierre-auguste-renoir": {
+    "name": "Pierre Auguste Renoir",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "pyotr-konchalovsky": {
+    "name": "Pyotr Konchalovsky",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "raphael-kirchner": {
+    "name": "Raphael Kirchner",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "rembrandt": {
+    "name": "Rembrandt",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "salvador-dali": {
+    "name": "Salvador Dali",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "vincent-van-gogh": {
+    "name": "Vincent Van Gogh",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "hieronymus-bosch": {
+    "name": "Hieronymus Bosch",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "leonardo-da-vinci": {
+    "name": "Leonardo Da Vinci",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "albrecht-durer": {
+    "name": "Albrecht Durer",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "edouard-cortes": {
+    "name": "Edouard Cortes",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "sam-francis": {
+    "name": "Sam Francis",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "juan-gris": {
+    "name": "Juan Gris",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "lucas-cranach-the-elder": {
+    "name": "Lucas Cranach The Elder",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "paul-gauguin": {
+    "name": "Paul Gauguin",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "konstantin-makovsky": {
+    "name": "Konstantin Makovsky",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "egon-schiele": {
+    "name": "Egon Schiele",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "thomas-eakins": {
+    "name": "Thomas Eakins",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "gustave-moreau": {
+    "name": "Gustave Moreau",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "francisco-goya": {
+    "name": "Francisco Goya",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "edvard-munch": {
+    "name": "Edvard Munch",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "henri-matisse": {
+    "name": "Henri Matisse",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "fra-angelico": {
+    "name": "Fra Angelico",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "maxime-maufra": {
+    "name": "Maxime Maufra",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "jan-matejko": {
+    "name": "Jan Matejko",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "mstislav-dobuzhinsky": {
+    "name": "Mstislav Dobuzhinsky",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "alfred-sisley": {
+    "name": "Alfred Sisley",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "mary-cassatt": {
+    "name": "Mary Cassatt",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "gustave-loiseau": {
+    "name": "Gustave Loiseau",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "fernando-botero": {
+    "name": "Fernando Botero",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "zinaida-serebriakova": {
+    "name": "Zinaida Serebriakova",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "georges-seurat": {
+    "name": "Georges Seurat",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "isaac-levitan": {
+    "name": "Isaac Levitan",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "joaquã­n-sorolla": {
+    "name": "Joaquín Sorolla",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "jacek-malczewski": {
+    "name": "Jacek Malczewski",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "berthe-morisot": {
+    "name": "Berthe Morisot",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "andy-warhol": {
+    "name": "Andy Warhol",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "arkhip-kuindzhi": {
+    "name": "Arkhip Kuindzhi",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "niko-pirosmani": {
+    "name": "Niko Pirosmani",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "james-tissot": {
+    "name": "James Tissot",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "vasily-polenov": {
+    "name": "Vasily Polenov",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "valentin-serov": {
+    "name": "Valentin Serov",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "pietro-perugino": {
+    "name": "Pietro Perugino",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "pierre-bonnard": {
+    "name": "Pierre Bonnard",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "ferdinand-hodler": {
+    "name": "Ferdinand Hodler",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "bartolome-esteban-murillo": {
+    "name": "Bartolome Esteban Murillo",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "giovanni-boldini": {
+    "name": "Giovanni Boldini",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "henri-martin": {
+    "name": "Henri Martin",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "gustav-klimt": {
+    "name": "Gustav Klimt",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "vasily-perov": {
+    "name": "Vasily Perov",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "odilon-redon": {
+    "name": "Odilon Redon",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "tintoretto": {
+    "name": "Tintoretto",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "gene-davis": {
+    "name": "Gene Davis",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "raphael": {
+    "name": "Raphael",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "john-henry-twachtman": {
+    "name": "John Henry Twachtman",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "henri-de-toulouse-lautrec": {
+    "name": "Henri De Toulouse Lautrec",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "antoine-blanchard": {
+    "name": "Antoine Blanchard",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "david-burliuk": {
+    "name": "David Burliuk",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "camille-corot": {
+    "name": "Camille Corot",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "konstantin-korovin": {
+    "name": "Konstantin Korovin",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "ivan-bilibin": {
+    "name": "Ivan Bilibin",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "titian": {
+    "name": "Titian",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "maurice-prendergast": {
+    "name": "Maurice Prendergast",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "edouard-manet": {
+    "name": "Edouard Manet",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "peter-paul-rubens": {
+    "name": "Peter Paul Rubens",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "aubrey-beardsley": {
+    "name": "Aubrey Beardsley",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "paolo-veronese": {
+    "name": "Paolo Veronese",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "joshua-reynolds": {
+    "name": "Joshua Reynolds",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "kuzma-petrov-vodkin": {
+    "name": "Kuzma Petrov Vodkin",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "gustave-caillebotte": {
+    "name": "Gustave Caillebotte",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "lucian-freud": {
+    "name": "Lucian Freud",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "michelangelo": {
+    "name": "Michelangelo",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "dante-gabriel-rossetti": {
+    "name": "Dante Gabriel Rossetti",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "felix-vallotton": {
+    "name": "Felix Vallotton",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "nikolay-bogdanov-belsky": {
+    "name": "Nikolay Bogdanov Belsky",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "georges-braque": {
+    "name": "Georges Braque",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "vasily-surikov": {
+    "name": "Vasily Surikov",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "fernand-leger": {
+    "name": "Fernand Leger",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "konstantin-somov": {
+    "name": "Konstantin Somov",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "katsushika-hokusai": {
+    "name": "Katsushika Hokusai",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "sir-lawrence-alma-tadema": {
+    "name": "Sir Lawrence Alma Tadema",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "vasily-vereshchagin": {
+    "name": "Vasily Vereshchagin",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "ernst-ludwig-kirchner": {
+    "name": "Ernst Ludwig Kirchner",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "mikhail-vrubel": {
+    "name": "Mikhail Vrubel",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "orest-kiprensky": {
+    "name": "Orest Kiprensky",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "william-merritt-chase": {
+    "name": "William Merritt Chase",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "aleksey-savrasov": {
+    "name": "Aleksey Savrasov",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "hans-memling": {
+    "name": "Hans Memling",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "amedeo-modigliani": {
+    "name": "Amedeo Modigliani",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "ivan-kramskoy": {
+    "name": "Ivan Kramskoy",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "utagawa-kuniyoshi": {
+    "name": "Utagawa Kuniyoshi",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "gustave-courbet": {
+    "name": "Gustave Courbet",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "william-turner": {
+    "name": "William Turner",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "theo-van-rysselberghe": {
+    "name": "Theo Van Rysselberghe",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "joseph-wright": {
+    "name": "Joseph Wright",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "edward-burne-jones": {
+    "name": "Edward Burne Jones",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "koloman-moser": {
+    "name": "Koloman Moser",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "viktor-vasnetsov": {
+    "name": "Viktor Vasnetsov",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "anthony-van-dyck": {
+    "name": "Anthony Van Dyck",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "raoul-dufy": {
+    "name": "Raoul Dufy",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "frans-hals": {
+    "name": "Frans Hals",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "hans-holbein-the-younger": {
+    "name": "Hans Holbein The Younger",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "ilya-mashkov": {
+    "name": "Ilya Mashkov",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "henri-fantin-latour": {
+    "name": "Henri Fantin Latour",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "m.c.-escher": {
+    "name": "M.c. Escher",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "el-greco": {
+    "name": "El Greco",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "mikalojus-ciurlionis": {
+    "name": "Mikalojus Ciurlionis",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "james-mcneill-whistler": {
+    "name": "James Mcneill Whistler",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "karl-bryullov": {
+    "name": "Karl Bryullov",
+    "excluded": true,
+    "status": "excluded"
+  },
+  "jacob-jordaens": {
+    "name": "Jacob Jordaens",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "thomas-gainsborough": {
+    "name": "Thomas Gainsborough",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "eugene-delacroix": {
+    "name": "Eugene Delacroix",
+    "excluded": false,
+    "status": "not excluded"
+  },
+  "canaletto": {
+    "name": "Canaletto",
+    "excluded": false,
+    "status": "not excluded"
+  }
+}
