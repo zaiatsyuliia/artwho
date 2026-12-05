@@ -21,6 +21,7 @@ venv/
 /model/ukr/best_artist_model.pt
 
 /stylized/
+dataset_preparation/theartwolf.html
 
 *.log
 
